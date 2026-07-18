@@ -1,0 +1,13 @@
+
+
+
+tor method 
+
+pmpaddr0 - 0x80000000
+pmpaddr1 - 0x80001000
+pmpaddr2 - 0x80002000
+
+
+napot
+
+pmpaddr0 - 0x800001ff

@@ -1,0 +1,5 @@
+*/*.o
+*/*.bin
+*/hello
+qemu.log
+
